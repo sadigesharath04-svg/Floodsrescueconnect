@@ -59,5 +59,5 @@ Existing systems lack real-time weather alerts, location-based SOS features, and
 ## 🏆 TechSeva Ideathon Update
 This version of *FloodsRescueConnect* was developed and finalized during the *TechSeva Ideathon 2025 (Prototype Round)* held in October–November 2025.
 
-🎥 *Demo Video:* [Add your Google Drive or YouTube link here]  
-📁 *Pitch Deck:* [Add your PDF link here if available]
+🎥 *Demo Video:* [https://docs.google.com/videos/d/1cpIhnSHjuBj-2lHh-5A6VCHaHAeuf_YJugOX2Ptd6AY/edit?usp=drive_link]  
+📁 *Pitch Deck:* [https://drive.google.com/file/d/1XbX4pLQSKYxkiHKOXW6_4Bccbc4N68zk/view?usp=sharing]
